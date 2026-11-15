@@ -1,5 +1,4 @@
 # Flow-Forge
-
 FlowForge is a small C++ project for simulating a simplified manufacturing process made up of connected processing units. I chose this project because I’m interested in engineering and wanted to apply programming concepts to a practical process-flow problem.
 
 The simulator is intended to provide basic estimates of flow rates, mass balance, efficiency, and economic feasibility. It is an educational model, not a replacement for industrial process-simulation software or a tool for real plant design.
