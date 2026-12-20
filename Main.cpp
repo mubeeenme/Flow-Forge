@@ -252,6 +252,6 @@ int bottleneck(double feed, double* plantlimit) {
         }
     }
     // Write the limit into the variable whose address was passed to this function.
-    *plantlimit = maxfeed[b];
+    *plantlimit = maxfeed[b]:
     return b;
 }
